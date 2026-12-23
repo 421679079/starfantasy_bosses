@@ -1,0 +1,58 @@
+{
+  "parent": "starfantasy_bosses:root",
+  "display": {
+    "icon": {
+      "item": "starfantasy_bosses:halo_of_creation"
+    },
+    "title": {
+      "text": "",
+      "extra": [
+        {
+          "text": "[",
+          "color": "#5599ff"
+        },
+        {
+          "text": "创",
+          "color": "#997ebb"
+        },
+        {
+          "text": "世",
+          "color": "#dd6377"
+        },
+        {
+          "text": "之",
+          "color": "#ff7755"
+        },
+        {
+          "text": "神",
+          "color": "#ffbb55"
+        },
+        {
+          "text": "]",
+          "color": "#ffff55"
+        }
+      ]
+    },
+    "description": {
+      "translate": "advancements.starfantasy_bosses.creation_god.description"
+    },
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": true
+  },
+  "criteria": {
+    "obtained": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "starfantasy_bosses:halo_of_creation"
+            ]
+          }
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "variants": {
+    "quarter=north_west": {
+      "model": "starfantasy_bosses:block/ruin_grader_altar_north_west"
+    },
+    "quarter=north_east": {
+      "model": "starfantasy_bosses:block/ruin_grader_altar_north_east"
+    },
+    "quarter=south_west": {
+      "model": "starfantasy_bosses:block/ruin_grader_altar_south_west"
+    },
+    "quarter=south_east": {
+      "model": "starfantasy_bosses:block/ruin_grader_altar_south_east"
+    }
+  }
+}

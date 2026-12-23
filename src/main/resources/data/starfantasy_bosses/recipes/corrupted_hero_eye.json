@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": ["ABA", "CEC", "DFD"],
+  "key": {
+    "A": { "item": "minecraft:iron_ingot" },
+    "B": { "item": "minecraft:diamond" },
+    "C": { "item": "minecraft:sea_lantern" },
+    "D": { "item": "minecraft:amethyst_shard" },
+    "E": { "item": "minecraft:ender_eye" },
+    "F": { "item": "minecraft:soul_lantern" }
+  },
+  "result": { "item": "starfantasy_bosses:corrupted_hero_eye", "count": 1 }
+}

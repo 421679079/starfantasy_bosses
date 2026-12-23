@@ -1,0 +1,399 @@
+{
+  "ruin_grader.broken_end": { "sounds": [ "starfantasy_bosses:ruin_grader/broken_end" ] },
+  "ruin_grader.broken_start": { "sounds": [ "starfantasy_bosses:ruin_grader/broken_start" ] },
+  "ruin_grader.combo_arm": { "sounds": [ "starfantasy_bosses:ruin_grader/combo_arm" ] },
+  "ruin_grader.combo_energyball": { "sounds": [ "starfantasy_bosses:ruin_grader/combo_energyball" ] },
+  "ruin_grader.combo_leg": { "sounds": [ "starfantasy_bosses:ruin_grader/combo_leg" ] },
+  "ruin_grader.combo_stomp": { "sounds": [ "starfantasy_bosses:ruin_grader/combo_stomp" ] },
+  "ruin_grader.combo_swipe": { "sounds": [ "starfantasy_bosses:ruin_grader/combo_swipe" ] },
+  "ruin_grader.dash_end": { "sounds": [ "starfantasy_bosses:ruin_grader/dash_end" ] },
+  "ruin_grader.dash_start": { "sounds": [ "starfantasy_bosses:ruin_grader/dash_start" ] },
+  "ruin_grader.death": { "sounds": [ "starfantasy_bosses:ruin_grader/death" ] },
+  "ruin_grader.destroy_dash_end": { "sounds": [ "starfantasy_bosses:ruin_grader/destroy_dash_end" ] },
+  "ruin_grader.destroy_dash_start": { "sounds": [ "starfantasy_bosses:ruin_grader/destroy_dash_start" ] },
+  "ruin_grader.destroy_enhance_end": { "sounds": [ "starfantasy_bosses:ruin_grader/destroy_enhance_end" ] },
+  "ruin_grader.destroy_enhance_loop": { "sounds": [ "starfantasy_bosses:ruin_grader/destroy_enhance_loop" ] },
+  "ruin_grader.destroy_enhance_start": { "sounds": [ "starfantasy_bosses:ruin_grader/destroy_enhance_start" ] },
+  "ruin_grader.destroy_move_end": { "sounds": [ "starfantasy_bosses:ruin_grader/destroy_move_end" ] },
+  "ruin_grader.destroy_move_start": { "sounds": [ "starfantasy_bosses:ruin_grader/destroy_move_start" ] },
+  "ruin_grader.destroy_moveatk_end": { "sounds": [ "starfantasy_bosses:ruin_grader/destroy_moveatk_end" ] },
+  "ruin_grader.destroy_moveatk_loop": { "sounds": [ "starfantasy_bosses:ruin_grader/destroy_moveatk_loop" ] },
+  "ruin_grader.destroy_moveatk_start": { "sounds": [ "starfantasy_bosses:ruin_grader/destroy_moveatk_start" ] },
+  "ruin_grader.destroy_stomp": { "sounds": [ "starfantasy_bosses:ruin_grader/destroy_stomp" ] },
+  "ruin_grader.energyball_shoot": { "sounds": [ "starfantasy_bosses:ruin_grader/energyball_shoot" ] },
+  "ruin_grader.laser_loop": { "sounds": [ { "name": "starfantasy_bosses:ruin_grader/laser_loop", "attenuation_distance": 24 } ] },
+  "ruin_grader.laser_start": { "sounds": [ { "name": "starfantasy_bosses:ruin_grader/laser_start", "attenuation_distance": 24 } ] },
+  "ruin_grader.spin_end": { "sounds": [ "starfantasy_bosses:ruin_grader/spin_end" ] },
+  "ruin_grader.spin_loop": { "sounds": [ "starfantasy_bosses:ruin_grader/spin_loop" ] },
+  "ruin_grader.spin_start": { "sounds": [ "starfantasy_bosses:ruin_grader/spin_start" ] },
+  "ruin_grader.step": { "sounds": [ "starfantasy_bosses:ruin_grader/step" ] },
+  "music.out_world": { "sounds": [ { "name": "starfantasy_bosses:music/out_world", "stream": true } ] },
+  "shield_open": { "sounds": [ "starfantasy_bosses:creation/shield_open" ] },
+  "shield_death": { "sounds": [ "starfantasy_bosses:creation/shield_death" ] },
+  "creation_realm_cast": { "sounds": [ "starfantasy_bosses:creation/tp_cast" ] },
+  "life_ray_cast": { "sounds": [ "starfantasy_bosses:creation/life_ray_cast" ] },
+  "life_ray_burst": { "sounds": [ "starfantasy_bosses:creation/life_ray_burst" ] },
+  "life_ray_shot": { "sounds": [ "starfantasy_bosses:creation/life_ray_shot" ] },
+  "creation_transfer": {"sounds": ["starfantasy_bosses:creation/transfer"]},
+  "exostrider_summon": {"sounds": ["starfantasy_bosses:exostrider_summon"]},
+  "exostrider_cast": {"sounds": ["starfantasy_bosses:exostrider_cast"]},
+  "staff_atk_01": { "sounds": ["starfantasy_bosses:staff_atk_01"] },
+  "staff_atk_02": { "sounds": ["starfantasy_bosses:staff_atk_02"] },
+  "staff_atk_03": { "sounds": ["starfantasy_bosses:staff_atk_03"] },
+  "staff_dash": { "sounds": ["starfantasy_bosses:staff_dash"] },
+  "staff_slam": { "sounds": ["starfantasy_bosses:staff_slam"] },
+  "staff_combo_b_loop": { "sounds": ["starfantasy_bosses:staff_combo_b_loop"] },
+  "staff_combo_b_end": { "sounds": ["starfantasy_bosses:staff_combo_b_end"] },
+  "attack_heavy": {
+    "sounds": [
+      "starfantasy_bosses:attack_heavy"
+    ]
+  },
+  "corrupted_hero_death": {
+    "sounds": [
+      "starfantasy_bosses:corrupted_hero_death"
+    ]
+  },
+  "sword_summon": {
+    "sounds": [
+      "starfantasy_bosses:sword_summon"
+    ]
+  },
+  "sword_shot": {
+    "sounds": [
+      "starfantasy_bosses:sword_shot"
+    ]
+  },
+  "lightning_bolt": {
+    "sounds": [
+      "starfantasy_bosses:lightning_bolt"
+    ]
+  },
+  "corrupted_hero_step": {
+    "sounds": [
+      "starfantasy_bosses:corrupted_hero_step"
+    ]
+  },
+  "corrupted_transition": {
+    "sounds": [
+      "starfantasy_bosses:corrupted_transition"
+    ]
+  },
+  "corrupted_hero_grabfinisher": {
+    "sounds": [
+      "starfantasy_bosses:corrupted_hero_grabfinisher"
+    ]
+  },
+  "corrupted_hero_bgm": {
+    "sounds": [
+      {
+        "name": "starfantasy_bosses:corrupted_hero",
+        "stream": true
+      }
+    ]
+  },
+  "denia_bgm": {
+    "sounds": [
+      {
+        "name": "starfantasy_bosses:denia",
+        "stream": true
+      }
+    ]
+  },
+  "denia_attack_claw": {
+    "sounds": [
+      "starfantasy_bosses:attack_claw"
+    ]
+  },
+  "denia_laser_summon": {
+    "sounds": [
+      "starfantasy_bosses:laser_summon"
+    ]
+  },
+  "denia_laser_hit": {
+    "sounds": [
+      "starfantasy_bosses:laser_hit"
+    ]
+  },
+  "denia_black_hole_loop": {
+    "sounds": [
+      "starfantasy_bosses:denia_black_hole_loop"
+    ]
+  },
+  "denia_black_hole_summon": {
+    "sounds": [
+      "starfantasy_bosses:denia_black_hole_summon"
+    ]
+  },
+  "denia_black_hole_hit": {
+    "sounds": [
+      "starfantasy_bosses:denia_black_hole_hit"
+    ]
+  },
+  "denia_blink": {
+    "sounds": [
+      "starfantasy_bosses:blink"
+    ]
+  },
+  "denia_time_count": {
+    "sounds": [
+      "starfantasy_bosses:time_count"
+    ]
+  },
+  "denia_scale_moving": {
+    "sounds": [
+      "starfantasy_bosses:salce_moving"
+    ]
+  },
+  "denia_voice_idle_1": {
+    "sounds": [
+      "starfantasy_bosses:denia/voice/denia_voice_idle_1"
+    ]
+  },
+  "denia_voice_idle_2": {
+    "sounds": [
+      "starfantasy_bosses:denia/voice/denia_voice_idle_2"
+    ]
+  },
+  "denia_voice_idle_3": {
+    "sounds": [
+      "starfantasy_bosses:denia/voice/denia_voice_idle_3"
+    ]
+  },
+  "denia_voice_1": {
+    "sounds": [
+      "starfantasy_bosses:denia/voice/denia_voice_1"
+    ]
+  },
+  "denia_voice_2": {
+    "sounds": [
+      "starfantasy_bosses:denia/voice/denia_voice_2"
+    ]
+  },
+  "denia_voice_3": {
+    "sounds": [
+      "starfantasy_bosses:denia/voice/denia_voice_3"
+    ]
+  },
+  "denia_voice_stun": {
+    "sounds": [
+      "starfantasy_bosses:denia/voice/denia_voice_stun"
+    ]
+  },
+  "denia_voice_death": {
+    "sounds": [
+      "starfantasy_bosses:denia/voice/denia_voice_death"
+    ]
+  },
+  "denia_voice_skill_1": {
+    "sounds": [
+      "starfantasy_bosses:denia/voice/denia_voice_skill_1"
+    ]
+  },
+  "denia_voice_skill_2": {
+    "sounds": [
+      "starfantasy_bosses:denia/voice/denia_voice_skill_2"
+    ]
+  },
+  "denia_voice_angry": {
+    "sounds": [
+      "starfantasy_bosses:denia/voice/denia_voice_angry"
+    ]
+  },
+  "dimensionalslash_1": {
+    "sounds": [
+      {
+        "name": "starfantasy_bosses:dimensionalslash_1",
+        "stream": false
+      }
+    ]
+  },
+  "dimensionalslash_2": {
+    "sounds": [
+      {
+        "name": "starfantasy_bosses:dimensionalslash_2",
+        "stream": false
+      }
+    ]
+  },
+  "mirror_boss_phase1_bgm": {
+    "sounds": [
+      {
+        "name": "starfantasy_bosses:mirror_boss_phase1",
+        "stream": true
+      }
+    ]
+  },
+  "mirror_boss_end_1": {
+    "sounds": [
+      {
+        "name": "starfantasy_bosses:mirror_boss_end_1",
+        "stream": true
+      }
+    ]
+  },
+  "mirror_boss_end_2": {
+    "sounds": [
+      {
+        "name": "starfantasy_bosses:mirror_boss_end_2",
+        "stream": true
+      }
+    ]
+  },
+  "burst_start": {
+    "sounds": [
+      "starfantasy_bosses:burst_start"
+    ]
+  },
+  "burst_loop": {
+    "sounds": [
+      "starfantasy_bosses:burst_loop"
+    ]
+  },
+  "burst_end": {
+    "sounds": [
+      "starfantasy_bosses:burst_end"
+    ]
+  },
+  "void_worm_hurt": {
+    "sounds": [
+      "starfantasy_bosses:void_worm_hurt"
+    ]
+  },
+  "mirror_boss_summon": {
+    "sounds": [
+      "starfantasy_bosses:mirror_boss_summon"
+    ]
+  },
+  "void_worm_end_denia_voice_1": {
+    "sounds": [
+      "starfantasy_bosses:void_worm/void_worm_end_denia_voice_1"
+    ]
+  },
+  "void_worm_end_denia_voice_2": {
+    "sounds": [
+      "starfantasy_bosses:void_worm/void_worm_end_denia_voice_2"
+    ]
+  },
+  "void_worm_end": {
+    "sounds": [
+      {
+        "name": "starfantasy_bosses:void_worm/void_worm_end",
+        "stream": true
+      }
+    ]
+  },
+  "void_worm_end_slash": {
+    "sounds": [
+      "starfantasy_bosses:void_worm/void_worm_end_slash"
+    ]
+  },
+  "void_worm_end_shield": {
+    "sounds": [
+      "starfantasy_bosses:void_worm/void_worm_end_shield"
+    ]
+  },
+  "void_worm_end_shield_burst": {
+    "sounds": [
+      "starfantasy_bosses:void_worm/void_worm_end_shield_burst"
+    ]
+  },
+  "void_worm_end_voice_1": {
+    "sounds": [
+      "starfantasy_bosses:void_worm/void_worm_end_voice_1"
+    ]
+  },
+  "void_worm_end_voice_2": {
+    "sounds": [
+      "starfantasy_bosses:void_worm/void_worm_end_voice_2"
+    ]
+  },
+  "void_worm_end_voice_3": {
+    "sounds": [
+      "starfantasy_bosses:void_worm/void_worm_end_voice_3"
+    ]
+  },
+  "void_worm_end_voice_4": {
+    "sounds": [
+      "starfantasy_bosses:void_worm/void_worm_end_voice_4"
+    ]
+  },
+  "void_worm_end_voice_5": {
+    "sounds": [
+      "starfantasy_bosses:void_worm/void_worm_end_voice_5"
+    ]
+  },
+  "void_worm_end_voice_6": {
+    "sounds": [
+      "starfantasy_bosses:void_worm/void_worm_end_voice_6"
+    ]
+  },
+  "void_worm_end_voice_7": {
+    "sounds": [
+      "starfantasy_bosses:void_worm/void_worm_end_voice_7"
+    ]
+  },
+  "void_worm_bgm": {
+    "sounds": [
+      {
+        "name": "starfantasy_bosses:void_worm",
+        "stream": true
+      }
+    ]
+  },
+  "void_worm_dash_start": {
+    "sounds": [
+      "starfantasy_bosses:void_worm_dash_start"
+    ]
+  },
+  "void_worm_web_start": {
+    "sounds": [
+      "starfantasy_bosses:void_worm_web_start"
+    ]
+  },
+  "void_worm_dash_ready": {
+    "sounds": [
+      "starfantasy_bosses:void_worm_dash_ready"
+    ]
+  },
+  "void_worm_lanser_start": {
+    "sounds": [
+      "starfantasy_bosses:void_worm_lanser_start"
+    ]
+  },
+  "void_worm_shot": {
+    "sounds": [
+      "starfantasy_bosses:void_worm_shot"
+    ]
+  },
+  "void_worm_shot_end": {
+    "sounds": [
+      "starfantasy_bosses:void_worm_shot_end"
+    ]
+  },
+  "void_worm_time_stop_start": {
+    "sounds": [
+      "starfantasy_bosses:void_worm_time_stop_start"
+    ]
+  },
+  "void_worm_fate_end": {
+    "sounds": [
+      "starfantasy_bosses:void_worm_fate_end"
+    ]
+  },
+  "void_worm_roar": {
+    "sounds": [
+      "starfantasy_bosses:void_worm_roar"
+    ]
+  },
+  "fleurdelys_burst_start": {
+    "sounds": [
+      "starfantasy_bosses:fleurdelys/burst_1"
+    ]
+  },
+  "fleurdelys_burst_explosion": {
+    "sounds": [
+      "starfantasy_bosses:fleurdelys/burst_2"
+    ]
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "display": {
+    "icon": {
+      "item": "starfantasy_bosses:denia_doll"
+    },
+    "title": {
+      "translate": "advancements.starfantasy_bosses.root.title"
+    },
+    "description": {
+      "translate": "advancements.starfantasy_bosses.root.description"
+    },
+    "background": "minecraft:textures/block/chiseled_quartz_block.png",
+    "show_toast": false,
+    "announce_to_chat": false
+  },
+  "criteria": {
+    "tick": {
+      "trigger": "minecraft:tick"
+    }
+  }
+}

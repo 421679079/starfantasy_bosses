@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:smithing_transform",
+  "template": {
+    "item": "starfantasy_bosses:threnodian_ingot"
+  },
+  "base": {
+    "item": "starfantasy_bosses:netherite_spear"
+  },
+  "addition": {
+    "item": "starfantasy_bosses:threnodian_ingot"
+  },
+  "result": {
+    "item": "starfantasy_bosses:threnodian_lance"
+  }
+}

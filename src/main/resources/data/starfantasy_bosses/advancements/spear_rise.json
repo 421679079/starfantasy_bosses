@@ -1,0 +1,15 @@
+{
+  "parent": "starfantasy_bosses:spear_uppercut",
+  "display": {
+    "icon": { "item": "minecraft:rabbit_foot" },
+    "title": { "translate": "advancements.starfantasy_bosses.spear_rise.title", "color": "#FF9900" },
+    "description": { "translate": "advancements.starfantasy_bosses.spear_rise.description" },
+    "frame": "task"
+  },
+  "criteria": {
+    "performed": {
+      "trigger": "starfantasy_bosses:spear_combo_start",
+      "conditions": { "combo": "spear_rise" }
+    }
+  }
+}

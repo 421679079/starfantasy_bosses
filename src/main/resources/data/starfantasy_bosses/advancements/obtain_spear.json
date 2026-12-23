@@ -1,0 +1,15 @@
+{
+  "parent": "starfantasy_bosses:root",
+  "display": {
+    "icon": { "item": "starfantasy_bosses:netherite_spear" },
+    "title": { "translate": "advancements.starfantasy_bosses.obtain_spear.title", "color": "green" },
+    "description": { "translate": "advancements.starfantasy_bosses.obtain_spear.description" },
+    "frame": "task"
+  },
+  "criteria": {
+    "spear": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": { "items": [{ "type": "starfantasy_bosses:spear_weapon" }] }
+    }
+  }
+}

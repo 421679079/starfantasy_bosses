@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:smithing_transform",
+  "template": {
+    "item": "starfantasy_bosses:questioning_us"
+  },
+  "base": {
+    "item": "starfantasy_bosses:starsteel_leggings"
+  },
+  "addition": {
+    "item": "starfantasy_bosses:threnodian_ingot"
+  },
+  "result": {
+    "item": "starfantasy_bosses:threnodian_leggings"
+  }
+}

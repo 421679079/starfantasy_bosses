@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": ["ARB", "MEM", "CLD"],
+  "key": {
+    "A": { "item": "minecraft:cut_copper" },
+    "B": { "item": "minecraft:exposed_cut_copper" },
+    "C": { "item": "minecraft:weathered_cut_copper" },
+    "D": { "item": "minecraft:oxidized_cut_copper" },
+    "R": { "item": "minecraft:redstone_block" },
+    "M": { "item": "minecraft:magma_block" },
+    "E": { "item": "minecraft:ender_eye" },
+    "L": { "item": "minecraft:lantern" }
+  },
+  "result": { "item": "starfantasy_bosses:ruin_grader_eye", "count": 1 }
+}

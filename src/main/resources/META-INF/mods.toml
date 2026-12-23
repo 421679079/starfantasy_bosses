@@ -1,0 +1,59 @@
+modLoader = "javafml"
+loaderVersion = "[47,)"
+license = "MIT License, Art Resources: All Rights Reserved."
+
+[[mods]]
+modId = "starfantasy_bosses"
+version = "${mod_version}"
+displayName = "Star Fantasy Bosses"
+authors = "Funits"
+description = ''''''
+
+[[dependencies.starfantasy_bosses]]
+modId = "forge"
+mandatory = true
+versionRange = "[47,)"
+ordering = "NONE"
+side = "BOTH"
+
+[[dependencies.starfantasy_bosses]]
+modId = "minecraft"
+mandatory = true
+versionRange = "[1.20.1,1.21)"
+ordering = "NONE"
+side = "BOTH"
+
+[[dependencies.starfantasy_bosses]]
+modId = "star_fantasy_library"
+mandatory = true
+versionRange = "[0.4.5,)"
+ordering = "AFTER"
+side = "BOTH"
+
+[[dependencies.starfantasy_bosses]]
+modId = "geckolib"
+mandatory = true
+versionRange = "[4.8.4,)"
+ordering = "AFTER"
+side = "BOTH"
+
+[[dependencies.starfantasy_bosses]]
+modId = "yes_steve_model"
+mandatory = false
+versionRange = "[2.6.5,)"
+ordering = "AFTER"
+side = "BOTH"
+
+[[dependencies.starfantasy_bosses]]
+modId = "curios"
+mandatory = true
+versionRange = "[5.14.1,)"
+ordering = "AFTER"
+side = "BOTH"
+
+[[dependencies.starfantasy_bosses]]
+modId = "slashblade"
+mandatory = false
+versionRange = "[1.9.65,)"
+ordering = "AFTER"
+side = "BOTH"

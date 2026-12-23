@@ -1,0 +1,30 @@
+{
+  "parent": "starfantasy_bosses:kill_ruin_grader",
+  "display": {
+    "icon": {
+      "item": "starfantasy_bosses:gravity_staff"
+    },
+    "title": {
+      "translate": "advancements.starfantasy_bosses.obtain_gravity_staff.title",
+      "color": "dark_purple"
+    },
+    "description": {
+      "translate": "advancements.starfantasy_bosses.obtain_gravity_staff.description"
+    },
+    "frame": "task"
+  },
+  "criteria": {
+    "gravity_staff": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "starfantasy_bosses:gravity_staff"
+            ]
+          }
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "parent": "starfantasy_bosses:discover_abandoned_foundry",
+  "display": {
+    "icon": {
+      "item": "starfantasy_bosses:chaos_furnace_core"
+    },
+    "title": {
+      "translate": "advancements.starfantasy_bosses.kill_ruin_grader.title"
+    },
+    "description": {
+      "translate": "advancements.starfantasy_bosses.kill_ruin_grader.description"
+    },
+    "frame": "challenge"
+  },
+  "criteria": {
+    "ruin_grader": {
+      "trigger": "minecraft:player_killed_entity",
+      "conditions": {
+        "entity": {
+          "type": "starfantasy_bosses:ruin_grader"
+        }
+      }
+    }
+  }
+}

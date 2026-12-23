@@ -1,0 +1,15 @@
+{
+  "parent": "starfantasy_bosses:root",
+  "display": {
+    "icon": { "item": "starfantasy_bosses:netherite_halberd" },
+    "title": { "translate": "advancements.starfantasy_bosses.obtain_halberd.title", "color": "green" },
+    "description": { "translate": "advancements.starfantasy_bosses.obtain_halberd.description" },
+    "frame": "task"
+  },
+  "criteria": {
+    "halberd": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": { "items": [{ "type": "starfantasy_bosses:halberd_weapon" }] }
+    }
+  }
+}

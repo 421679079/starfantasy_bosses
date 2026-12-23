@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " R ",
+    " G ",
+    "B Y"
+  ],
+  "key": {
+    "R": {
+      "item": "starfantasy_bosses:red_moon_fragment"
+    },
+    "G": {
+      "item": "minecraft:gold_block"
+    },
+    "B": {
+      "item": "starfantasy_bosses:blue_moon_fragment"
+    },
+    "Y": {
+      "item": "starfantasy_bosses:yellow_moon_fragment"
+    }
+  },
+  "result": {
+    "item": "starfantasy_bosses:three_moons_key",
+    "count": 1
+  }
+}

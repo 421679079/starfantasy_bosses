@@ -1,0 +1,25 @@
+{
+  "display": {
+    "icon": {
+      "item": "starfantasy_bosses:denia_doll"
+    },
+    "title": {
+      "translate": "advancements.starfantasy_bosses.kill_denia.title"
+    },
+    "description": {
+      "translate": "advancements.starfantasy_bosses.kill_denia.description"
+    },
+    "frame": "challenge"
+  },
+  "parent": "starfantasy_bosses:discover_void_temple",
+  "criteria": {
+    "denia": {
+      "trigger": "minecraft:player_killed_entity",
+      "conditions": {
+        "entity": {
+          "type": "starfantasy_bosses:denia"
+        }
+      }
+    }
+  }
+}

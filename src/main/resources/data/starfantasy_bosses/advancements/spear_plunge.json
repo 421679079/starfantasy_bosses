@@ -1,0 +1,15 @@
+{
+  "parent": "starfantasy_bosses:spear_air_sweep",
+  "display": {
+    "icon": { "item": "minecraft:anvil" },
+    "title": { "translate": "advancements.starfantasy_bosses.spear_plunge.title", "color": "green" },
+    "description": { "translate": "advancements.starfantasy_bosses.spear_plunge.description" },
+    "frame": "task"
+  },
+  "criteria": {
+    "performed": {
+      "trigger": "starfantasy_bosses:spear_combo_start",
+      "conditions": { "combo": "spear_falling_start" }
+    }
+  }
+}

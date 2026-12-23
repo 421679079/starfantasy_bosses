@@ -1,0 +1,15 @@
+{
+  "parent": "starfantasy_bosses:spear_basic_combo",
+  "display": {
+    "icon": { "item": "minecraft:iron_sword" },
+    "title": { "translate": "advancements.starfantasy_bosses.spear_kick.title", "color": "green" },
+    "description": { "translate": "advancements.starfantasy_bosses.spear_kick.description" },
+    "frame": "task"
+  },
+  "criteria": {
+    "performed": {
+      "trigger": "starfantasy_bosses:spear_combo_start",
+      "conditions": { "combo": "spear_combo_d" }
+    }
+  }
+}

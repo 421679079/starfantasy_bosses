@@ -1,0 +1,15 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_core": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": { "items": [{ "items": ["starfantasy_bosses:chaos_furnace_core"] }] }
+    },
+    "has_the_recipe": {
+      "trigger": "minecraft:recipe_unlocked",
+      "conditions": { "recipe": "starfantasy_bosses:ancient_debris_from_chaos_furnace_core" }
+    }
+  },
+  "requirements": [["has_core", "has_the_recipe"]],
+  "rewards": { "recipes": ["starfantasy_bosses:ancient_debris_from_chaos_furnace_core"] }
+}

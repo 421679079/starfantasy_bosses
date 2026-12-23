@@ -1,0 +1,34 @@
+{
+  "structures": [
+    {
+      "structure": "starfantasy_bosses:abandoned_foundry",
+      "weight": 1
+    }
+  ],
+  "placement": {
+    "type": "starfantasy_bosses:foundry_random_spread",
+    "salt": 184923517,
+    "spacing": 64,
+    "separation": 32,
+    "frequency": 1.0,
+    "locate_offset": [
+      8,
+      0,
+      8
+    ],
+    "avoid": [
+      {
+        "sets": "#starfantasy_bosses:foundry_avoid_small",
+        "radius": 5
+      },
+      {
+        "sets": "#starfantasy_bosses:foundry_avoid_large",
+        "radius": 8
+      },
+      {
+        "sets": "#starfantasy_bosses:foundry_avoid_giant",
+        "radius": 12
+      }
+    ]
+  }
+}

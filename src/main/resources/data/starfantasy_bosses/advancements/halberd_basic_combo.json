@@ -1,0 +1,15 @@
+{
+  "parent": "starfantasy_bosses:obtain_halberd",
+  "display": {
+    "icon": { "item": "minecraft:diamond_sword" },
+    "title": { "translate": "advancements.starfantasy_bosses.halberd_basic_combo.title", "color": "yellow" },
+    "description": { "translate": "advancements.starfantasy_bosses.halberd_basic_combo.description" },
+    "frame": "task"
+  },
+  "criteria": {
+    "performed": {
+      "trigger": "starfantasy_bosses:halberd_combo_start",
+      "conditions": { "combo": "combo_a_5" }
+    }
+  }
+}

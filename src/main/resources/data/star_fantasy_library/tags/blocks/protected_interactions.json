@@ -1,0 +1,15 @@
+{
+  "replace": false,
+  "values": [
+    "starfantasy_bosses:corrupted_king_altar",
+    "starfantasy_bosses:illusory_birth_altar",
+    "starfantasy_bosses:void_respawn_anchor",
+    "starfantasy_bosses:ruin_grader_altar",
+    "#minecraft:beds",
+    "minecraft:chest",
+    "minecraft:barrel",
+    { "id": "waystones:waystone", "required": false },
+    { "id": "lootr:lootr_chest", "required": false },
+    { "id": "lootr:lootr_barrel", "required": false }
+  ]
+}

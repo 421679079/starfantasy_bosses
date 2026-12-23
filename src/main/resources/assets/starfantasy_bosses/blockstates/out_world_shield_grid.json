@@ -1,0 +1,8 @@
+{
+  "variants": {
+    "quadrant=0": { "model": "starfantasy_bosses:block/out_world_shield_grid_0" },
+    "quadrant=1": { "model": "starfantasy_bosses:block/out_world_shield_grid_1" },
+    "quadrant=2": { "model": "starfantasy_bosses:block/out_world_shield_grid_2" },
+    "quadrant=3": { "model": "starfantasy_bosses:block/out_world_shield_grid_3" }
+  }
+}

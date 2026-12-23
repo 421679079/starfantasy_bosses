@@ -1,0 +1,25 @@
+{
+  "display": {
+    "icon": {
+      "item": "starfantasy_bosses:bone_chalice"
+    },
+    "title": {
+      "translate": "advancements.starfantasy_bosses.kill_corrupted_hero.title"
+    },
+    "description": {
+      "translate": "advancements.starfantasy_bosses.kill_corrupted_hero.description"
+    },
+    "frame": "challenge"
+  },
+  "parent": "starfantasy_bosses:discover_antitower",
+  "criteria": {
+    "corrupted_hero": {
+      "trigger": "minecraft:player_killed_entity",
+      "conditions": {
+        "entity": {
+          "type": "starfantasy_bosses:corrupted_hero"
+        }
+      }
+    }
+  }
+}

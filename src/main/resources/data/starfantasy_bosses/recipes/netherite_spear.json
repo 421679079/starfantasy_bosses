@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": ["  N", "SND", "B  "],
+  "key": {
+    "N": { "item": "minecraft:netherite_ingot" },
+    "S": { "item": "minecraft:shield" },
+    "D": { "item": "minecraft:red_dye" },
+    "B": { "item": "minecraft:blaze_rod" }
+  },
+  "result": { "item": "starfantasy_bosses:netherite_spear", "count": 1 }
+}

@@ -1,0 +1,12 @@
+{
+  "parent": "starfantasy_bosses:royal_guard",
+  "display": {
+    "icon": { "item": "minecraft:shield" },
+    "title": { "translate": "advancements.starfantasy_bosses.precise_defense.title", "color": "green" },
+    "description": { "translate": "advancements.starfantasy_bosses.precise_defense.description" },
+    "frame": "task"
+  },
+  "criteria": {
+    "blocked_attack": { "trigger": "minecraft:impossible" }
+  }
+}

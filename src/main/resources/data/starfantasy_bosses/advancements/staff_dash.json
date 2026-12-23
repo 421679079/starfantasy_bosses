@@ -1,0 +1,15 @@
+{
+  "parent": "starfantasy_bosses:obtain_staff",
+  "display": {
+    "icon": { "item": "minecraft:firework_rocket" },
+    "title": { "translate": "advancements.starfantasy_bosses.staff_dash.title", "color": "#8DE7B5" },
+    "description": { "translate": "advancements.starfantasy_bosses.staff_dash.description" },
+    "frame": "task"
+  },
+  "criteria": {
+    "performed": {
+      "trigger": "starfantasy_bosses:staff_combo_start",
+      "conditions": { "combo": "staff_dash" }
+    }
+  }
+}

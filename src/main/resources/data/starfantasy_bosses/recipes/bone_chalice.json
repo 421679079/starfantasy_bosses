@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "BNB",
+    " B ",
+    "BBB"
+  ],
+  "key": {
+    "B": { "item": "minecraft:bone_block" },
+    "N": { "item": "minecraft:nether_star" }
+  },
+  "result": {
+    "item": "starfantasy_bosses:bone_chalice",
+    "count": 1
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "structures": [
+    {
+      "structure": "starfantasy_bosses:void_temple",
+      "weight": 1
+    }
+  ],
+  "placement": {
+    "type": "minecraft:random_spread",
+    "salt": 173829451,
+    "locate_offset": [40, 1, 40],
+    "spacing": 384,
+    "separation": 313
+  }
+}

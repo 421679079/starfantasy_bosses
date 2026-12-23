@@ -1,0 +1,15 @@
+{
+  "name": "starfantasy_bosses:void_temple/start_pool",
+  "fallback": "minecraft:empty",
+  "elements": [
+    {
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "location": "starfantasy_bosses:denia/void_temple_sanctum",
+        "processors": "minecraft:empty",
+        "projection": "rigid"
+      },
+      "weight": 1
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:entity",
+  "pools": [{
+    "rolls": 1,
+    "entries": [{
+      "type": "minecraft:loot_table",
+      "name": "starfantasy_bosses:entities/aleph_one_loot_display"
+    }]
+  }]
+}

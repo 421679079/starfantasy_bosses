@@ -1,0 +1,20 @@
+{
+  "parent": "starfantasy_bosses:obtain_spear",
+  "display": {
+    "icon": { "item": "minecraft:arrow" },
+    "title": { "translate": "advancements.starfantasy_bosses.spear_dash.title", "color": "green" },
+    "description": { "translate": "advancements.starfantasy_bosses.spear_dash.description" },
+    "frame": "task"
+  },
+  "criteria": {
+    "performed": {
+      "trigger": "starfantasy_bosses:spear_combo_start",
+      "conditions": { "combo": "spear_dash_ground" }
+    },
+    "airborne": {
+      "trigger": "starfantasy_bosses:spear_combo_start",
+      "conditions": { "combo": "spear_dash_air" }
+    }
+  },
+  "requirements": [["performed", "airborne"]]
+}

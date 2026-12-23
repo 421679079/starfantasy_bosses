@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    "starfantasy_bosses:corrupted_hero",
+    "starfantasy_bosses:ruin_grader",
+    "starfantasy_bosses:denia",
+    "starfantasy_bosses:mirror_boss"
+  ]
+}

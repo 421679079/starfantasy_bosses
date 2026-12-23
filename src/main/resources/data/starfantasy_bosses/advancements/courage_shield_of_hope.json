@@ -1,0 +1,23 @@
+{
+  "parent": "starfantasy_bosses:false_sky",
+  "display": {
+    "icon": {
+      "item": "starfantasy_bosses:distant_ideal_city_necklace"
+    },
+    "title": {
+      "translate": "advancements.starfantasy_bosses.courage_shield_of_hope.title"
+    },
+    "description": {
+      "translate": "advancements.starfantasy_bosses.courage_shield_of_hope.description",
+      "color": "gray"
+    },
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": true
+  },
+  "criteria": {
+    "awakened": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

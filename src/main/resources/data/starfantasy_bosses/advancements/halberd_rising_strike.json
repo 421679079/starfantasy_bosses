@@ -1,0 +1,15 @@
+{
+  "parent": "starfantasy_bosses:halberd_basic_combo",
+  "display": {
+    "icon": { "item": "minecraft:golden_sword" },
+    "title": { "translate": "advancements.starfantasy_bosses.halberd_rising_strike.title", "color": "#87CEFA" },
+    "description": { "translate": "advancements.starfantasy_bosses.halberd_rising_strike.description" },
+    "frame": "task"
+  },
+  "criteria": {
+    "performed": {
+      "trigger": "starfantasy_bosses:halberd_combo_start",
+      "conditions": { "combo": "combo_c" }
+    }
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "type": "starfantasy_bosses:creation_vortex",
+  "generator": {
+    "type": "minecraft:flat",
+    "settings": {
+      "biome": "starfantasy_bosses:creation_vortex",
+      "features": false,
+      "lakes": false,
+      "structure_overrides": [],
+      "layers": [
+        {
+          "block": "minecraft:air",
+          "height": 128
+        },
+        {
+          "block": "starfantasy_bosses:out_world_shield_grid",
+          "height": 1
+        }
+      ]
+    }
+  }
+}

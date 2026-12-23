@@ -1,0 +1,15 @@
+{
+  "parent": "starfantasy_bosses:obtain_spear",
+  "display": {
+    "icon": { "item": "minecraft:feather" },
+    "title": { "translate": "advancements.starfantasy_bosses.spear_air_sweep.title", "color": "#87CEFA" },
+    "description": { "translate": "advancements.starfantasy_bosses.spear_air_sweep.description" },
+    "frame": "task"
+  },
+  "criteria": {
+    "performed": {
+      "trigger": "starfantasy_bosses:spear_combo_start",
+      "conditions": { "combo": "spear_air_sweep" }
+    }
+  }
+}

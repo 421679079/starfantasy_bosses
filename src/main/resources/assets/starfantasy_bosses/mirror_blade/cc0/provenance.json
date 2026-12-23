@@ -1,0 +1,199 @@
+{
+  "source": "Yes Steve Model 2.6.5 built-in assets",
+  "license": "CC0-1.0",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "assets": [
+    {
+      "pack": "default",
+      "source": "animations/slashblade.animation.json",
+      "asset": "slashblade.animation.json",
+      "sha256": "af05ec10f7e23dd7148f6a72bdba8abd0e4899dd9e7bf6d65cc42e4feba118fb",
+      "metadata": {
+        "name": "Default",
+        "tips": "默认模型（Default Model）",
+        "license": {
+          "type": "CC 0"
+        },
+        "authors": [
+          {
+            "name": "哥斯拉",
+            "role": "模型",
+            "avatar": "avatar/gsl.png",
+            "contact": {
+              "Afdian": "https://afdian.com/a/6TGESILA",
+              "Bilibili": "https://space.bilibili.com/17798027"
+            },
+            "comment": "一个MC模型/YSM作者，想法很多，时间很少"
+          },
+          {
+            "name": "端木一动不动",
+            "role": "动画",
+            "avatar": "avatar/dm.png",
+            "comment": "永远都在ing"
+          },
+          {
+            "name": "甜粽子",
+            "role": "动画",
+            "avatar": "avatar/tzz.png",
+            "comment": "(ᗜˬᗜ)"
+          },
+          {
+            "name": "星屑海螺",
+            "role": "动画",
+            "avatar": "avatar/hl.png",
+            "contact": {
+              "Afdian": "https://afdian.com/a/lucia2048",
+              "Bilibili": "https://space.bilibili.com/14975572"
+            },
+            "comment": "漂泊于群星之中"
+          },
+          {
+            "name": "蓝玫瑰",
+            "role": "材质/模型",
+            "avatar": "avatar/lmg.png",
+            "contact": {
+              "Bilibili": "https://space.bilibili.com/11814817"
+            },
+            "comment": "8月24号，传奇永不落幕"
+          },
+          {
+            "name": "艾雷克亚",
+            "role": "铁魔法动画",
+            "avatar": "avatar/arekya.jpg",
+            "contact": {
+              "Bilibili": "https://space.bilibili.com/480946180"
+            },
+            "comment": "发癫"
+          }
+        ],
+        "link": {
+          "home": "https://modrinth.com/mod/yes-steve-model",
+          "donate": "https://afdian.com/a/ysmmod"
+        }
+      }
+    },
+    {
+      "pack": "misc/2_steve",
+      "source": "models/main.json",
+      "asset": "steve.geo.json",
+      "sha256": "568a7e2dad1656d839ca6c81f27e5b97236aa6d3c4ed241af6947fa90b1e08dc",
+      "metadata": {
+        "name": "Steve （史蒂夫）",
+        "tips": "原版史蒂夫模型（Minecraft Steve Model）",
+        "license": {
+          "type": "CC 0"
+        },
+        "authors": [
+          {
+            "name": "哥斯拉",
+            "role": "模型",
+            "avatar": "avatar/gsl.png",
+            "contact": {
+              "Afdian": "https://afdian.com/a/6TGESILA",
+              "Bilibili": "https://space.bilibili.com/17798027"
+            },
+            "comment": "一个MC模型/YSM作者，想法很多，时间很少"
+          },
+          {
+            "name": "端木一动不动",
+            "role": "动画",
+            "avatar": "avatar/dm.png",
+            "comment": "永远都在ing"
+          },
+          {
+            "name": "甜粽子",
+            "role": "动画",
+            "avatar": "avatar/tzz.png",
+            "comment": "(ᗜˬᗜ)"
+          }
+        ],
+        "link": {
+          "home": "https://modrinth.com/mod/yes-steve-model",
+          "donate": "https://afdian.com/a/ysmmod"
+        }
+      }
+    },
+    {
+      "pack": "misc/1_alex",
+      "source": "models/main.json",
+      "asset": "alex.geo.json",
+      "sha256": "e6116e2e01f0a3e5a86105caa933afc60687b5e4b7571d27fb0708908fb7f783",
+      "metadata": {
+        "name": "Alex （艾利克斯）",
+        "tips": "原版艾利克斯模型（Minecraft Alex Model）",
+        "license": {
+          "type": "CC 0"
+        },
+        "authors": [
+          {
+            "name": "哥斯拉",
+            "role": "模型",
+            "avatar": "avatar/gsl.png",
+            "contact": {
+              "Afdian": "https://afdian.com/a/6TGESILA",
+              "Bilibili": "https://space.bilibili.com/17798027"
+            },
+            "comment": "一个MC模型/YSM作者，想法很多，时间很少"
+          },
+          {
+            "name": "端木一动不动",
+            "role": "动画",
+            "avatar": "avatar/dm.png",
+            "comment": "永远都在ing"
+          },
+          {
+            "name": "甜粽子",
+            "role": "动画",
+            "avatar": "avatar/tzz.png",
+            "comment": "(ᗜˬᗜ)"
+          }
+        ],
+        "link": {
+          "home": "https://modrinth.com/mod/yes-steve-model",
+          "donate": "https://afdian.com/a/ysmmod"
+        }
+      }
+    },
+    {
+      "pack": "misc/2_steve",
+      "source": "animations/main.animation.json",
+      "asset": "steve.animation.json",
+      "sha256": "d03d0cdfdb80e0d02fc927945128abc770b77aea54f1ed719255206086ae3295",
+      "metadata": {
+        "name": "Steve （史蒂夫）",
+        "tips": "原版史蒂夫模型（Minecraft Steve Model）",
+        "license": {
+          "type": "CC 0"
+        },
+        "authors": [
+          {
+            "name": "哥斯拉",
+            "role": "模型",
+            "avatar": "avatar/gsl.png",
+            "contact": {
+              "Afdian": "https://afdian.com/a/6TGESILA",
+              "Bilibili": "https://space.bilibili.com/17798027"
+            },
+            "comment": "一个MC模型/YSM作者，想法很多，时间很少"
+          },
+          {
+            "name": "端木一动不动",
+            "role": "动画",
+            "avatar": "avatar/dm.png",
+            "comment": "永远都在ing"
+          },
+          {
+            "name": "甜粽子",
+            "role": "动画",
+            "avatar": "avatar/tzz.png",
+            "comment": "(ᗜˬᗜ)"
+          }
+        ],
+        "link": {
+          "home": "https://modrinth.com/mod/yes-steve-model",
+          "donate": "https://afdian.com/a/ysmmod"
+        }
+      }
+    }
+  ]
+}

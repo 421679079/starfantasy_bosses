@@ -1,0 +1,15 @@
+{
+  "parent": "starfantasy_bosses:root",
+  "display": {
+    "icon": { "item": "starfantasy_bosses:netherite_staff" },
+    "title": { "translate": "advancements.starfantasy_bosses.obtain_staff.title", "color": "#8DE7B5" },
+    "description": { "translate": "advancements.starfantasy_bosses.obtain_staff.description" },
+    "frame": "task"
+  },
+  "criteria": {
+    "staff": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": { "items": [{ "type": "starfantasy_bosses:staff_weapon" }] }
+    }
+  }
+}

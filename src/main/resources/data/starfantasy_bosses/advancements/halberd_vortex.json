@@ -1,0 +1,15 @@
+{
+  "parent": "starfantasy_bosses:halberd_basic_combo",
+  "display": {
+    "icon": { "item": "minecraft:iron_sword" },
+    "title": { "translate": "advancements.starfantasy_bosses.halberd_vortex.title", "color": "green" },
+    "description": { "translate": "advancements.starfantasy_bosses.halberd_vortex.description" },
+    "frame": "task"
+  },
+  "criteria": {
+    "performed": {
+      "trigger": "starfantasy_bosses:halberd_combo_start",
+      "conditions": { "combo": "combo_d_start" }
+    }
+  }
+}

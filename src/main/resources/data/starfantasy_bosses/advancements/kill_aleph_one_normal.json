@@ -1,0 +1,17 @@
+{
+  "parent": "starfantasy_bosses:false_sky",
+  "display": {
+    "icon": { "item": "starfantasy_bosses:void_matter_fragment" },
+    "title": { "translate": "advancements.starfantasy_bosses.kill_aleph_one_normal.title", "color": "dark_purple" },
+    "description": { "translate": "advancements.starfantasy_bosses.kill_aleph_one_normal.description" },
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": true
+  },
+  "criteria": {
+    "aleph_one": {
+      "trigger": "minecraft:player_killed_entity",
+      "conditions": { "entity": { "type": "starfantasy_bosses:void_worm" } }
+    }
+  }
+}

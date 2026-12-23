@@ -1,0 +1,6 @@
+{
+  "variants": {
+    "half=lower": { "model": "minecraft:block/polished_blackstone_brick_slab" },
+    "half=upper": { "model": "starfantasy_bosses:block/antitower_passage_upper" }
+  }
+}

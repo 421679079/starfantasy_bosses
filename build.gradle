@@ -1,0 +1,48 @@
+plugins {
+    id 'java'
+    id 'net.minecraftforge.gradle' version '6.0.54'
+    id 'org.spongepowered.mixin' version '0.7.38'
+}
+
+group = 'com.starfantasy'
+version = '0.3.2'
+java.toolchain.languageVersion = JavaLanguageVersion.of(17)
+
+minecraft {
+    mappings channel: 'official', version: '1.20.1'
+}
+
+repositories {
+    flatDir { dirs 'libs' }
+    mavenCentral()
+}
+
+dependencies {
+    minecraft 'net.minecraftforge:forge:1.20.1-47.4.10'
+    compileOnly fg.deobf('local:star_fantasy_library:0.4.6')
+    compileOnly fg.deobf('local:curios-forge:5.14.1+1.20.1')
+    compileOnly fg.deobf('local:jade:11.13.2')
+    compileOnly fg.deobf('local:SlashBladeResharped-1.20.1:1.9.65')
+    compileOnly fg.deobf('local:geckolib-forge-1.20.1:4.8.4')
+    compileOnly files(provider {
+        zipTree(file('libs/geckolib-forge-1.20.1-4.8.4.jar')).matching {
+            include 'META-INF/jarjar/mclib-20.jar'
+        }.singleFile
+    })
+    annotationProcessor 'org.spongepowered:mixin:0.8.5:processor'
+}
+
+mixin {
+    add sourceSets.main, 'starfantasy_bosses.refmap.json'
+    config 'starfantasy_bosses.mixins.json'
+    config 'starfantasy_bosses.oculus.mixins.json'
+}
+
+tasks.withType(JavaCompile).configureEach {
+    options.encoding = 'UTF-8'
+    options.incremental = false
+}
+tasks.named('processResources', ProcessResources) {
+    inputs.property 'mod_version', project.version
+    filesMatching('META-INF/mods.toml') { expand mod_version: project.version }
+}

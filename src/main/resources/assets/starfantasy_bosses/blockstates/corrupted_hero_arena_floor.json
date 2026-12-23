@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "intact=true": {
+      "model": "starfantasy_bosses:block/corrupted_hero_arena_floor"
+    },
+    "intact=false": {
+      "model": "starfantasy_bosses:block/corrupted_hero_arena_floor"
+    }
+  }
+}

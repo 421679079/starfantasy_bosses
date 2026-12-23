@@ -1,0 +1,17 @@
+{
+  "type": "starfantasy_bosses:out_world",
+  "generator": {
+    "type": "minecraft:flat",
+    "settings": {
+      "biome": "starfantasy_bosses:out_world",
+      "features": false,
+      "lakes": false,
+      "layers": [
+        {
+          "block": "minecraft:air",
+          "height": 1
+        }
+      ]
+    }
+  }
+}

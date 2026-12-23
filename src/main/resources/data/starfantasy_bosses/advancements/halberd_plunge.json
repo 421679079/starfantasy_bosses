@@ -1,0 +1,15 @@
+{
+  "parent": "starfantasy_bosses:obtain_halberd",
+  "display": {
+    "icon": { "item": "minecraft:anvil" },
+    "title": { "translate": "advancements.starfantasy_bosses.halberd_plunge.title", "color": "green" },
+    "description": { "translate": "advancements.starfantasy_bosses.halberd_plunge.description" },
+    "frame": "task"
+  },
+  "criteria": {
+    "performed": {
+      "trigger": "starfantasy_bosses:halberd_combo_start",
+      "conditions": { "combo": "combo_falling_start" }
+    }
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "parent": "starfantasy_bosses:staff_basic_combo",
+  "display": {
+    "icon": { "item": "minecraft:blaze_rod" },
+    "title": { "translate": "advancements.starfantasy_bosses.staff_charged_attack.title", "color": "#85D4FF" },
+    "description": { "translate": "advancements.starfantasy_bosses.staff_charged_attack.description" },
+    "frame": "task"
+  },
+  "criteria": {
+    "performed": {
+      "trigger": "starfantasy_bosses:staff_combo_start",
+      "conditions": { "combo": "staff_combo_c" }
+    }
+  }
+}

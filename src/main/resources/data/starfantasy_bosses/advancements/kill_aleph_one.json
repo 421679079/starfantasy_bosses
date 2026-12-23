@@ -1,0 +1,16 @@
+{
+  "parent": "starfantasy_bosses:courage_shield_of_hope",
+  "display": {
+    "icon": { "item": "minecraft:ender_pearl" },
+    "title": { "translate": "advancements.starfantasy_bosses.kill_aleph_one.title", "color": "yellow" },
+    "description": { "translate": "advancements.starfantasy_bosses.kill_aleph_one.description" },
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": true
+  },
+  "criteria": {
+    "aleph_one": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

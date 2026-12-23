@@ -1,0 +1,15 @@
+{
+  "parent": "starfantasy_bosses:staff_basic_combo",
+  "display": {
+    "icon": { "item": "minecraft:glowstone_dust" },
+    "title": { "translate": "advancements.starfantasy_bosses.staff_resonance.title", "color": "#FFB161" },
+    "description": { "translate": "advancements.starfantasy_bosses.staff_resonance.description" },
+    "frame": "task"
+  },
+  "criteria": {
+    "performed": {
+      "trigger": "starfantasy_bosses:staff_combo_start",
+      "conditions": { "combo": "staff_combo_b_start" }
+    }
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "type": "minecraft:smelting",
+  "category": "blocks",
+  "ingredient": { "item": "starfantasy_bosses:chaos_furnace_core" },
+  "result": { "item": "minecraft:ancient_debris", "count": 2 },
+  "experience": 0,
+  "cookingtime": 1200
+}

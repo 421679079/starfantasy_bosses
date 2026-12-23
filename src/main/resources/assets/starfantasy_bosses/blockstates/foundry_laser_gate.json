@@ -1,0 +1,17 @@
+{
+  "variants": {
+    "axis=x,open=true": {
+      "model": "minecraft:block/air"
+    },
+    "axis=x,open=false": {
+      "model": "starfantasy_bosses:block/foundry_laser_gate"
+    },
+    "axis=z,open=true": {
+      "model": "minecraft:block/air"
+    },
+    "axis=z,open=false": {
+      "model": "starfantasy_bosses:block/foundry_laser_gate",
+      "y": 90
+    }
+  }
+}

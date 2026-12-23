@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": ["ABA", "CEC", "DFD"],
+  "key": {
+    "A": { "item": "minecraft:shulker_shell" },
+    "B": { "item": "minecraft:end_crystal" },
+    "C": { "item": "minecraft:redstone_block" },
+    "D": { "item": "minecraft:crying_obsidian" },
+    "E": { "item": "minecraft:ender_eye" },
+    "F": { "item": "minecraft:popped_chorus_fruit" }
+  },
+  "result": { "item": "starfantasy_bosses:denia_eye", "count": 1 }
+}

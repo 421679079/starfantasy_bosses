@@ -1,0 +1,14 @@
+{
+  "parent": "starfantasy_bosses:root",
+  "display": {
+    "icon": { "item": "starfantasy_bosses:three_moons_key" },
+    "title": { "translate": "advancements.starfantasy_bosses.false_sky.title" },
+    "description": { "translate": "advancements.starfantasy_bosses.false_sky.description" },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true
+  },
+  "criteria": {
+    "opened_rift": { "trigger": "minecraft:impossible" }
+  }
+}

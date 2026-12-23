@@ -1,0 +1,21 @@
+{
+  "display": {
+    "icon": {
+      "item": "starfantasy_bosses:kamiyo_eye"
+    },
+    "title": {
+      "translate": "advancements.starfantasy_bosses.combo_future_destiny.title",
+      "color": "green"
+    },
+    "description": {
+      "translate": "advancements.starfantasy_bosses.combo_future_destiny.description"
+    },
+    "frame": "challenge"
+  },
+  "parent": "starfantasy_bosses:kill_aleph_one",
+  "criteria": {
+    "transcend_destiny": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

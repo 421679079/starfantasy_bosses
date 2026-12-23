@@ -1,0 +1,7 @@
+{
+  "type": "starfantasy_bosses:abandoned_foundry",
+  "biomes": "#starfantasy_bosses:has_structure/abandoned_foundry",
+  "step": "surface_structures",
+  "terrain_adaptation": "none",
+  "spawn_overrides": {}
+}

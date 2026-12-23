@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:smithing_transform",
+  "template": {
+    "item": "starfantasy_bosses:starsteel_ingot"
+  },
+  "base": {
+    "item": "starfantasy_bosses:netherite_halberd"
+  },
+  "addition": {
+    "item": "starfantasy_bosses:starsteel_ingot"
+  },
+  "result": {
+    "item": "starfantasy_bosses:starsteel_halberd"
+  }
+}

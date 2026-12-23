@@ -1,0 +1,15 @@
+{
+  "parent": "starfantasy_bosses:kill_denia",
+  "display": {
+    "icon": { "item": "starfantasy_bosses:void_matter_fragment" },
+    "title": { "translate": "advancements.starfantasy_bosses.come_home_often.title" },
+    "description": { "translate": "advancements.starfantasy_bosses.come_home_often.description" },
+    "frame": "task"
+  },
+  "criteria": {
+    "fragment": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": { "items": [{ "items": ["starfantasy_bosses:void_matter_fragment"] }] }
+    }
+  }
+}

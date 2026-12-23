@@ -1,0 +1,15 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_ender_eye": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": { "items": [{ "items": ["minecraft:ender_eye"] }] }
+    },
+    "has_the_recipe": {
+      "trigger": "minecraft:recipe_unlocked",
+      "conditions": { "recipe": "starfantasy_bosses:denia_eye" }
+    }
+  },
+  "requirements": [["has_ender_eye", "has_the_recipe"]],
+  "rewards": { "recipes": ["starfantasy_bosses:denia_eye"] }
+}

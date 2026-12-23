@@ -1,0 +1,15 @@
+{
+  "parent": "starfantasy_bosses:obtain_staff",
+  "display": {
+    "icon": { "item": "minecraft:amethyst_shard" },
+    "title": { "translate": "advancements.starfantasy_bosses.staff_basic_combo.title", "color": "#FFDF80" },
+    "description": { "translate": "advancements.starfantasy_bosses.staff_basic_combo.description" },
+    "frame": "task"
+  },
+  "criteria": {
+    "performed": {
+      "trigger": "starfantasy_bosses:staff_combo_start",
+      "conditions": { "combo": "staff_a_3" }
+    }
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "type": "minecraft:smithing_transform",
+  "template": { "item": "minecraft:nether_star" },
+  "base": { "item": "starfantasy_bosses:netherite_staff" },
+  "addition": { "item": "starfantasy_bosses:chaos_furnace_core" },
+  "result": { "item": "starfantasy_bosses:gravity_staff" }
+}

@@ -1,0 +1,15 @@
+{
+  "parent": "starfantasy_bosses:root",
+  "display": {
+    "icon": { "item": "minecraft:shield" },
+    "title": { "translate": "advancements.starfantasy_bosses.royal_guard.title", "color": "green" },
+    "description": { "translate": "advancements.starfantasy_bosses.royal_guard.description" },
+    "frame": "task"
+  },
+  "criteria": {
+    "guard_weapon": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": { "items": [{ "type": "starfantasy_bosses:guard_weapon" }] }
+    }
+  }
+}
